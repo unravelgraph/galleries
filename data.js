@@ -1653,6 +1653,41 @@ const PEOPLE = [
         "lastAdded": "2026-08-10"
     },
     {
+        "id": "kim-minji",
+        "folder": "kim minji",
+        "folders": {
+            "avatars": [
+                {
+                    "name": "minji1.webp",
+                    "url": "optimized/kim minji/avatars/minji1.webp",
+                    "date": ""
+                },
+                {
+                    "name": "minji2.webp",
+                    "url": "optimized/kim minji/avatars/minji2.webp",
+                    "date": ""
+                },
+                {
+                    "name": "minji3.webp",
+                    "url": "optimized/kim minji/avatars/minji3.webp",
+                    "date": ""
+                },
+                {
+                    "name": "minji4.webp",
+                    "url": "optimized/kim minji/avatars/minji4.webp",
+                    "date": ""
+                }
+            ],
+            "gifs": []
+        },
+        "name": "Kim Minji",
+        "dob": "2004",
+        "ethnicity": [
+            "Korean"
+        ],
+        "lastAdded": null
+    },
+    {
         "id": "kong-xueer",
         "folder": "kong xueer",
         "folders": {
@@ -1723,6 +1758,11 @@ const PEOPLE = [
                     "date": "2026-08-10"
                 },
                 {
+                    "name": "leehan10.webp",
+                    "url": "optimized/leehan/avatars/leehan10.webp",
+                    "date": ""
+                },
+                {
                     "name": "leehan2.webp",
                     "url": "optimized/leehan/avatars/leehan2.webp",
                     "date": "2026-08-10"
@@ -1756,6 +1796,11 @@ const PEOPLE = [
                     "name": "leehan8.webp",
                     "url": "optimized/leehan/avatars/leehan8.webp",
                     "date": "2026-08-10"
+                },
+                {
+                    "name": "leehan9.webp",
+                    "url": "optimized/leehan/avatars/leehan9.webp",
+                    "date": ""
                 }
             ],
             "gifs": []
