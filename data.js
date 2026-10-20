@@ -1227,6 +1227,16 @@ const PEOPLE = [
                     "date": "2026-08-10"
                 },
                 {
+                    "name": "heyu12.webp",
+                    "url": "optimized/heyu/avatars/heyu12.webp",
+                    "date": ""
+                },
+                {
+                    "name": "heyu13.webp",
+                    "url": "optimized/heyu/avatars/heyu13.webp",
+                    "date": ""
+                },
+                {
                     "name": "heyu2.webp",
                     "url": "optimized/heyu/avatars/heyu2.webp",
                     "date": "2026-08-10"
