@@ -2046,6 +2046,11 @@ const PEOPLE = [
                     "name": "yujie4.webp",
                     "url": "optimized/shen yujie/avatars/yujie4.webp",
                     "date": ""
+                },
+                {
+                    "name": "yujie5.webp",
+                    "url": "optimized/shen yujie/avatars/yujie5.webp",
+                    "date": ""
                 }
             ],
             "gifs": [
@@ -3099,6 +3104,11 @@ const PEOPLE = [
                 {
                     "name": "keyu10.webp",
                     "url": "optimized/zhou keyu/avatars/keyu10.webp",
+                    "date": ""
+                },
+                {
+                    "name": "keyu11.webp",
+                    "url": "optimized/zhou keyu/avatars/keyu11.webp",
                     "date": ""
                 },
                 {
